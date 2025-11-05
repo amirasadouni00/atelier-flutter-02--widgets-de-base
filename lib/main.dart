@@ -50,10 +50,41 @@ class MainApp extends StatelessWidget {
                 ),
               ),
               SizedBox(height: 20), // espace avant le Stack
-
               Stack(
                 alignment: Alignment.center,
                 children: [
+                  SizedBox(height: 20), // espace avant la Row
+
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                    crossAxisAlignment: CrossAxisAlignment.center,
+                    children: [
+                      Icon(
+                        Icons.home,
+                        color: const Color.fromARGB(255, 222, 243, 33),
+                        size: 40,
+                      ),
+                      Icon(
+                        Icons.star,
+                        color: const Color.fromARGB(34, 255, 193, 7),
+                        size: 40,
+                      ),
+                      Icon(Icons.settings, color: Colors.grey, size: 40),
+                    ],
+                  ),
+                  SizedBox(height: 20), // espace avant la deuxième colonne
+
+                  Column(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    crossAxisAlignment: CrossAxisAlignment.center,
+                    children: [
+                      Text('Titre principal', style: TextStyle(fontSize: 22)),
+                      SizedBox(height: 20),
+                      Text('Sous-titre ou description'),
+                      Icon(Icons.thumb_up, color: Colors.green, size: 40),
+                    ],
+                  ),
+
                   Container(width: 200, height: 200, color: Colors.blueAccent),
                   Icon(
                     Icons.star,
