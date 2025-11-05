@@ -34,6 +34,38 @@ class MainApp extends StatelessWidget {
                   ),
                 ),
               ),
+              Container(
+                margin: EdgeInsets.all(20),
+                padding: EdgeInsets.all(17),
+                decoration: BoxDecoration(
+                  color: const Color.fromARGB(255, 199, 8, 126),
+                  borderRadius: BorderRadius.circular(13),
+                ),
+                child: Text(
+                  'Boite stylisée avec Container',
+                  style: TextStyle(
+                    color: const Color.fromARGB(255, 3, 136, 197),
+                    fontSize: 18,
+                  ),
+                ),
+              ),
+              SizedBox(height: 20), // espace avant le Stack
+
+              Stack(
+                alignment: Alignment.center,
+                children: [
+                  Container(width: 200, height: 200, color: Colors.blueAccent),
+                  Icon(
+                    Icons.star,
+                    size: 100,
+                    color: const Color.fromARGB(255, 255, 7, 131),
+                  ),
+                  Text(
+                    'Superposé !',
+                    style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+                  ),
+                ],
+              ),
             ],
           ),
         ),
